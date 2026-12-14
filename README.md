@@ -1,11 +1,5 @@
 # AWS Multi-Tier Application Refactoring
 
-![AWS](https://img.shields.io/badge/AWS-Cloud-232F3E?logo=amazonwebservices)
-![Java](https://img.shields.io/badge/Java-Application-orange)
-![Maven](https://img.shields.io/badge/Maven-Build-C71A36?logo=apachemaven)
-![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-Messaging-FF6600?logo=rabbitmq)
-
 ## Project overview
 
 This project modernizes the VProfile multi-tier Java web application by replacing self-managed backend services with AWS managed services. It builds on my earlier `AWS-Multi-Tier-Application-Deployment` lift-and-shift project, reducing the need to manually provision, configure and maintain individual application and backend servers.
